@@ -8,6 +8,7 @@ A POSIX-style command shell for Windows, written in VBScript and shipped as one 
 | version | 0.1.1 |
 | category | system |
 | bin | `ash` |
+| asset | `ash.bat` |
 | license | MIT |
 
 ```bat
@@ -45,7 +46,7 @@ A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-fo
 
 ## Install
 
-Download `ash.bat` from the [latest release](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) and put it on `PATH`. batget will install it as `batget install ash` once it lists packages built from other languages.
+In banix: `batget install ash`, which takes `ash.bat` from the latest release and checks it against `SHA256SUMS`. Without banix: download `ash.bat` from the [latest release](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) and put it on `PATH`.
 
 ## Status
 

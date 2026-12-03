@@ -8,6 +8,7 @@ POSIX-подобная командная оболочка для Windows на V
 | version | 0.1.1 |
 | category | system |
 | bin | `ash` |
+| asset | `ash.bat` |
 | license | MIT |
 
 ```bat
@@ -45,7 +46,7 @@ ash работает на любой Windows с Windows Script Host: ничег�
 
 ## Установка
 
-Скачайте `ash.bat` из [последнего релиза](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) и положите в `PATH`. batget будет ставить его как `batget install ash`, когда научится находить пакеты, собранные из других языков.
+В banix: `batget install ash` — он берёт `ash.bat` из последнего релиза и сверяет с `SHA256SUMS`. Без banix: скачайте `ash.bat` из [последнего релиза](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) и положите в `PATH`.
 
 ## Состояние
 
