@@ -3,7 +3,7 @@
 ' MIT License, see LICENSE.md.
 Option Explicit
 
-Const ASH_VERSION = "0.1.0"
+Const ASH_VERSION = "0.1.1"
 Const CTL_BRK = 1
 Const CTL_CONT = 2
 Const CTL_RET = 3
