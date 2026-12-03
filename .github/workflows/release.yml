@@ -1,0 +1,32 @@
+name: release
+
+# Builds ash.bat from src/ash.vbs with batpak (installed by batget), tests the script and the pack,
+# and, when the version in README.md has no release yet, releases it from main.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build, test, release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/build.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ash
+          path: ${{ runner.temp }}/ash/out
+          if-no-files-found: ignore

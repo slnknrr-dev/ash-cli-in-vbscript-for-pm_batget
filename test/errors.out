@@ -1,0 +1,13 @@
+syntax 2
+before
+set -e 1
+set -u 2
+? 2
+exit 300 -> 44
+return 5
+test error 2
+shift 1
+cd 1
+last
+trap ran
+[exit 6]

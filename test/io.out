@@ -1,0 +1,25 @@
+read: first
+read: second
+second
+findstr status 0
+no match status 1
+1:first
+2:second
+got one
+got two
+got three
+home is set 5
+	tab kept
+literal $HOME `x`
+to-stderr
+err
+not found 127
+cmd exit 7
+negated 1
+and-ok
+or-ok
+[captured]
+errors.sh io.sh syntax.sh
+removed
+dev null ok
+[exit 0]

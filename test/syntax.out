@@ -1,0 +1,45 @@
+x is 5 $x $x a b a b
+2 one two three
+[one two]
+[three]
+<one>
+<two>
+<three>
+star: one two three
+c.tar.gz /a/b/c.tar /a/b/c a/b/c.tar.gz 13
+dflt dflt2 alt filled filled
+14 20 3 2 -3 16 0 31 8
+n=15
+nested deep backticks
+   ab|cd   |00042|ff|FF|10|3.14|x|%
+a-b-c-
+tab	here nl
+
+no-newline
+tilde-ok
+txt
+xy
+while 1
+while 2
+while 3
+until 0
+1a
+2a
+if1
+elif
+fact 6 = 720
+g inner 2
+status 3 x=5
+in sub
+after 4 x=5
+brace2
+alias says there
+eval 42
+R=1
+y=[unset]
+opt a 
+opt b val
+opt c 
+OPTIND=5
+1|2|3:4
+[exit 0]

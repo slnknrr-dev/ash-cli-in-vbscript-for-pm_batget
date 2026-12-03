@@ -1,0 +1,7 @@
+*.vbs -text
+*.bat -text
+*.cmd -text
+*.ini -text
+*.sh text eol=lf
+*.out text eol=lf
+*.yml text eol=lf
