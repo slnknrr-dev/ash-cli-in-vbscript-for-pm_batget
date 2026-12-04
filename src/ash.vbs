@@ -3,7 +3,7 @@
 ' MIT License, see LICENSE.md.
 Option Explicit
 
-Const ASH_VERSION = "0.1.1"
+Const ASH_VERSION = "0.1.2"
 Const CTL_BRK = 1
 Const CTL_CONT = 2
 Const CTL_RET = 3
@@ -1240,7 +1240,8 @@ Function ProcInfo()
   Set m = svc.Get("Win32_Process.Handle='" & gPid & "'")
   ProcInfo = m.CommandLine
   If Err.Number <> 0 Then ProcInfo = ""
-  e.Terminate
+  ' closing the input ends pause at once; Terminate waits about two seconds
+  e.StdIn.Close
   Err.Clear
 End Function
 

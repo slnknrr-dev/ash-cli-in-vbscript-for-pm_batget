@@ -5,7 +5,7 @@ A POSIX-style command shell for Windows, written in VBScript and shipped as one 
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.1 |
+| version | 0.1.2 |
 | category | system |
 | bin | `ash` |
 | asset | `ash.bat` |
