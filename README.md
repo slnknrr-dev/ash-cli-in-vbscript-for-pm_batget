@@ -5,10 +5,10 @@ A POSIX-style command shell for Windows, written in VBScript and shipped as one 
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.2 |
+| version | 0.2.0 |
 | category | system |
 | bin | `ash` |
-| asset | `ash.bat` |
+| src | `ash.vbs` |
 | license | MIT |
 
 ```bat
@@ -17,7 +17,7 @@ ash build.sh release
 ash
 ```
 
-ash runs on any Windows with Windows Script Host: nothing to install, no PowerShell, no .NET. `src/ash.vbs` is the shell. CI packs it with [batpak][] into `ash.bat`, which on first start unpacks `ash.vbs` into `%LOCALAPPDATA%\batpak\ash\<version>` and from then on runs it with `cscript`.
+ash runs on any Windows with Windows Script Host: nothing to install, no PowerShell, no .NET. `src/ash.vbs` is the shell. batget installs it as it is: `bin/ash.cmd` runs `ash.vbs` beside it with `cscript`. CI also packs it with [batpak][] into `ash.bat`, which on first start unpacks `ash.vbs` into `%LOCALAPPDATA%\batpak\ash\<version>` and from then on runs it with `cscript`.
 
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 
@@ -46,11 +46,11 @@ A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-fo
 
 ## Install
 
-In banix: `batget install ash`, which takes `ash.bat` from the latest release and checks it against `SHA256SUMS`. Without banix: download `ash.bat` from the [latest release](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) and put it on `PATH`.
+In banix: `batget install ash`, which takes `bin/ash.cmd` and `src/ash.vbs` at the tag of the latest release. Without banix: download `ash.bat` from the [latest release](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) and put it on `PATH`.
 
 ## Status
 
-Works. Tests in `test/` run in CI against `src/ash.vbs` and the packed `ash.bat`.
+Works. Tests in `test/` run in CI against `ash` laid out as batget installs it and against the packed `ash.bat`.
 
 ## License
 

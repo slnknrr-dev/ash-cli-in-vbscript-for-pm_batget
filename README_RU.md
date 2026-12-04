@@ -5,10 +5,10 @@ POSIX-подобная командная оболочка для Windows на V
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.2 |
+| version | 0.2.0 |
 | category | system |
 | bin | `ash` |
-| asset | `ash.bat` |
+| src | `ash.vbs` |
 | license | MIT |
 
 ```bat
@@ -17,7 +17,7 @@ ash build.sh release
 ash
 ```
 
-ash работает на любой Windows с Windows Script Host: ничего не нужно ставить, ни PowerShell, ни .NET. Сама оболочка — `src/ash.vbs`. CI упаковывает её [batpak][] в `ash.bat`, который при первом запуске распаковывает `ash.vbs` в `%LOCALAPPDATA%\batpak\ash\<версия>` и дальше запускает его через `cscript`.
+ash работает на любой Windows с Windows Script Host: ничего не нужно ставить, ни PowerShell, ни .NET. Сама оболочка — `src/ash.vbs`. batget ставит её как есть: `bin/ash.cmd` запускает лежащий рядом `ash.vbs` через `cscript`. CI ещё упаковывает её [batpak][] в `ash.bat`, который при первом запуске распаковывает `ash.vbs` в `%LOCALAPPDATA%\batpak\ash\<версия>` и дальше запускает его через `cscript`.
 
 Пакет [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin) — Unix-подобного окружения для Windows на batch.
 
@@ -46,11 +46,11 @@ ash работает на любой Windows с Windows Script Host: ничег�
 
 ## Установка
 
-В banix: `batget install ash` — он берёт `ash.bat` из последнего релиза и сверяет с `SHA256SUMS`. Без banix: скачайте `ash.bat` из [последнего релиза](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) и положите в `PATH`.
+В banix: `batget install ash` — он берёт `bin/ash.cmd` и `src/ash.vbs` на теге последнего релиза. Без banix: скачайте `ash.bat` из [последнего релиза](https://github.com/slnknrr-dev/ash-cli-in-vbscript-for-pm_batget/releases/latest) и положите в `PATH`.
 
 ## Состояние
 
-Работает. Тесты из `test/` гоняются в CI на `src/ash.vbs` и на упакованном `ash.bat`.
+Работает. Тесты из `test/` гоняются в CI на `ash`, разложенном так, как его ставит batget, и на упакованном `ash.bat`.
 
 ## Лицензия
 
