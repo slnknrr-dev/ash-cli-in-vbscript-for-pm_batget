@@ -21,7 +21,7 @@ text.h{font-family:'Segoe UI',system-ui,sans-serif;font-size:12px}
 <text x="16" y="183" xml:space="preserve"><tspan class="p">C:\demo&gt;</tspan><tspan class="c"> ash -c "f=C:/logs/app.2026-12-08.log; echo ${f##*/} '-&gt;' ${f%.log}.zip"</tspan></text>
 <text class="t" x="16" y="201" xml:space="preserve">app.2026-12-08.log -&gt; C:/logs/app.2026-12-08.zip</text>
 <text x="16" y="219" xml:space="preserve"><tspan class="p">C:\demo&gt;</tspan><tspan class="c"> ash -c "v=$(ver | findstr Version); echo running on: ${v# }"</tspan></text>
-<text class="t" x="16" y="237" xml:space="preserve">running on: Microsoft Windows [Version 10.0.28000.1836]</text>
+<text class="t" x="16" y="237" xml:space="preserve">running on: Microsoft Windows [Version 10.0.26100.33828]</text>
 <text class="m" x="16" y="273" xml:space="preserve"># a script: functions, case, read, a here-document, exit codes</text>
 <text x="16" y="291" xml:space="preserve"><tspan class="p">C:\demo&gt;</tspan><tspan class="c"> ash -c "./check.sh app.ini || echo exit code $?"</tspan></text>
 <text class="t" x="16" y="309" xml:space="preserve">warning: debug is true</text>
