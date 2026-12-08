@@ -1,0 +1,10 @@
+title: ash: a POSIX shell for cmd.exe, in one VBScript file
+# loops and arithmetic, right in cmd.exe
+ash -c "for i in 1 2 3; do echo $i squared is $((i * i)); done"
+
+# parameter expansion, and Windows commands inside $( )
+ash -c "f=C:/logs/app.2026-12-08.log; echo ${f##*/} '->' ${f%%.log}.zip"
+ash -c "v=$(ver | findstr Version); echo running on: ${v# }"
+
+# a script: functions, case, read, a here-document, exit codes
+ash -c "./check.sh app.ini || echo exit code $?"

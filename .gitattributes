@@ -5,3 +5,6 @@
 *.sh text eol=lf
 *.out text eol=lf
 *.yml text eol=lf
+demo/files/** -text
+*.svg text eol=lf
+*.txt text eol=lf

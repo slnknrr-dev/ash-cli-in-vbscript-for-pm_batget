@@ -30,3 +30,7 @@ jobs:
           name: ash
           path: ${{ runner.temp }}/ash/out
           if-no-files-found: ignore
+  demo:
+    needs: release
+    if: github.event_name != 'pull_request'
+    uses: slnknrr-dev/batget-batchfile-repos/.github/workflows/demo.yml@main

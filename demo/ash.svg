@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="659" height="399" viewBox="0 0 659 399" role="img" aria-label="ash: a POSIX shell for cmd.exe, in one VBScript file">
+<title>ash: a POSIX shell for cmd.exe, in one VBScript file</title>
+<style>
+.bg{fill:#f7fafa}.bar{fill:#e2eeee}.edge{fill:none;stroke:#a3c4c4}.t{fill:#1f2e2e}.p{fill:#008b8b}.c{fill:#006b6b;font-weight:600}.m{fill:#668080}.h{fill:#3a5252}
+text{font-family:ui-monospace,'Cascadia Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace;font-size:13px;white-space:pre}
+text.h{font-family:'Segoe UI',system-ui,sans-serif;font-size:12px}
+@media (prefers-color-scheme:dark){.bg{fill:#0d1818}.bar{fill:#152525}.edge{stroke:#2b4747}.t{fill:#d3e1e1}.p{fill:#30d5c8}.c{fill:#7fe8df}.m{fill:#7d9999}.h{fill:#a6bdbd}}
+</style>
+<rect class="bg" width="659" height="399"/>
+<rect class="bar" width="659" height="30"/>
+<rect class="p" x="12" y="10" width="10" height="10"/>
+<text class="h" x="30" y="19.5">ash: a POSIX shell for cmd.exe, in one VBScript file</text>
+<path class="edge" stroke-width="1.2" d="M575 15.5h10M605 10.5h9v9h-9zM635 10l9 9M635 19l9 -9"/>
+<rect class="edge" x="0.5" y="0.5" width="658" height="398"/>
+<text class="m" x="16" y="57" xml:space="preserve"># loops and arithmetic, right in cmd.exe</text>
+<text x="16" y="75" xml:space="preserve"><tspan class="p">C:\demo&gt;</tspan><tspan class="c"> ash -c "for i in 1 2 3; do echo $i squared is $((i * i)); done"</tspan></text>
+<text class="t" x="16" y="93" xml:space="preserve">1 squared is 1</text>
+<text class="t" x="16" y="111" xml:space="preserve">2 squared is 4</text>
+<text class="t" x="16" y="129" xml:space="preserve">3 squared is 9</text>
+<text class="m" x="16" y="165" xml:space="preserve"># parameter expansion, and Windows commands inside $( )</text>
+<text x="16" y="183" xml:space="preserve"><tspan class="p">C:\demo&gt;</tspan><tspan class="c"> ash -c "f=C:/logs/app.2026-12-08.log; echo ${f##*/} '-&gt;' ${f%.log}.zip"</tspan></text>
+<text class="t" x="16" y="201" xml:space="preserve">app.2026-12-08.log -&gt; C:/logs/app.2026-12-08.zip</text>
+<text x="16" y="219" xml:space="preserve"><tspan class="p">C:\demo&gt;</tspan><tspan class="c"> ash -c "v=$(ver | findstr Version); echo running on: ${v# }"</tspan></text>
+<text class="t" x="16" y="237" xml:space="preserve">running on: Microsoft Windows [Version 10.0.28000.1836]</text>
+<text class="m" x="16" y="273" xml:space="preserve"># a script: functions, case, read, a here-document, exit codes</text>
+<text x="16" y="291" xml:space="preserve"><tspan class="p">C:\demo&gt;</tspan><tspan class="c"> ash -c "./check.sh app.ini || echo exit code $?"</tspan></text>
+<text class="t" x="16" y="309" xml:space="preserve">warning: debug is true</text>
+<text class="t" x="16" y="327" xml:space="preserve">  file:     app.ini</text>
+<text class="t" x="16" y="345" xml:space="preserve">  settings: 3</text>
+<text class="t" x="16" y="363" xml:space="preserve">  warnings: 1</text>
+<text class="t" x="16" y="381" xml:space="preserve">exit code 1</text>
+</svg>
